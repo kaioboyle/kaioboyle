@@ -12,7 +12,7 @@ from html import escape
 # ───────────────────────── CONFIG ─────────────────────────
 USER = "kaioboyle"
 HANDLE = "kaio@atlas"
-BIRTHDAY = date(2009, 10, 11)          # used for the "Uptime" line — edit to your real date
+BIRTHDAY = date(2009, 10, 15)          # used for the "Uptime" line — edit to your real date
 COLORS = {
     "bg": "#0d1117", "border": "#2d2650",
     "handle": "#c084fc",    # purple
