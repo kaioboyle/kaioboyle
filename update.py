@@ -28,10 +28,10 @@ INFO = [
         ("Uptime", "{uptime}"),
         ("Host", "Worcestershire, West Midlands"),
         ("Kernel", "Student Software Developer"),
-        ("IDE", "VSCode, IntelliJ IDEA, PyCharm, Spyder"),
+        ("IDE", "VSCode, Visual Studio, IntelliJ IDEA, PyCharm, Spyder"),
     ]),
     (None, [
-        ("Languages.Programming", "Python, Java, JavaScript, C++"),
+        ("Languages.Programming", "Python, Java, JavaScript, C++, C#"),
         ("Languages.Real", "English"),
     ]),
     (None, [
